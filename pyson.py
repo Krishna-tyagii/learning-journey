@@ -140,8 +140,8 @@
 # df=pd.read_csv("easy_students_data.csv")
 # print(df.to_string())
 
-import pandas as pd
-df=pd.read_csv("easy_students_data.csv",index_col="Name")
+# import pandas as pd
+# df=pd.read_csv("easy_students_data.csv",index_col="Name")
 # print(df["Name"].to_string())
 # print(df["City"].to_string())
 # print(df[["City", "Score"]].to_string())
@@ -165,7 +165,7 @@ df=pd.read_csv("easy_students_data.csv",index_col="Name")
 
 #Data cleaning
 
-import pandas as pd
+# import pandas as pd
 # df=df.drop(columns=['City' , 'Score'])
 
 # df=df.dropna(subset=['City'])
@@ -176,5 +176,24 @@ import pandas as pd
 # df["City"]=df["City"].str.lower()
 
 # df["Subject"]=df["Subject"].astype(str)
+# print(df.to_string())
 
-print(df.to_string())
+import matplotlib.pyplot as plt
+import numpy as np
+
+x=np.array([1, 2, 3, 4, 5])
+y=np.array([2, 4, 6, 8, 10])
+style = {
+    'linestyle': '-',
+    'marker': '.',
+    'markersize': 110,
+    'markerfacecolor': 'yellow',
+    'markeredgecolor': 'pink',
+    'markeredgewidth': 111
+}
+
+plt.plot(x, y, **style)
+plt.show()
+
+
+
