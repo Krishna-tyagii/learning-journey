@@ -223,3 +223,24 @@
 
 # plt.pie(values, labels=categories,autopct="%1.1f%%",colors=colors, startangle=90)
 # plt.show()
+
+# import matplotlib.pyplot as plt
+# x=[1,2,3,4,5]
+# y=[2,4,6,8,10]
+
+# plt.scatter(x,y,color='blue',marker='o',s=100,edgecolor='black')
+# plt.title("Scatter Plot")
+# plt.xlabel("X Values")
+# plt.ylabel("Y Values")
+# plt.show()
+
+import matplotlib.pyplot as plt
+
+import numpy as np
+scores=np.random.normal(loc=75,scale=10,size=100)
+scores = np.clip(scores, 0, 100)
+plt.hist(scores,bins=10 ,edgecolor='black',color='blue',alpha=0.7)
+plt.title("Distribution of Student Scores")
+plt.xlabel("Scores")    
+plt.ylabel("Number of Students")
+plt.show()
