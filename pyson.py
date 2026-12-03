@@ -119,11 +119,27 @@
 # print(series[series >=1500])
 
 
+# import pandas as pd
+# data = {"Name": ["A", "B", "C", "D"], "Age": [20, 21, None, 22], 
+#         "Marks": [85, 90, 88, None]}
+# df = pd.DataFrame(data , index = ['a', 'b', 'c', 'd'])
+# print(df.iloc[0])
+
+
+# import pandas as pd
+# data = {"Name": ["A", "B", "C", "D"], "Age": [20, 21, None, 22], 
+#         "Marks": [85, 90, 88, None]}
+# df = pd.DataFrame(data)
+# df["job"] = ["Engineer", "Doctor", "Teacher", "Lawyer"]
+# abc =pd.DataFrame([{"Name": "abc","Age":"22","Marks":"22","job":"nigga"},
+#                    {"Name": "abcd","Age":"222","Marks":"222","job":"dnigga"}], index=[4, 5])
+# df =pd.concat([df, abc])
+# print(df)
+
 import pandas as pd
-data = {"Name": ["A", "B", "C", "D"], "Age": [20, 21, None, 22], 
-        "Marks": [85, 90, 88, None]}
-df = pd.DataFrame(data , index = ['a', 'b', 'c', 'd'])
-print(df.iloc[0])
+df=pd.read_csv("meow.csv")
+print(df.to_string())
+
 
 
 
