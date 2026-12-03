@@ -136,10 +136,24 @@
 # df =pd.concat([df, abc])
 # print(df)
 
+# import pandas as pd
+# df=pd.read_csv("easy_students_data.csv")
+# print(df.to_string())
+
 import pandas as pd
-df=pd.read_csv("meow.csv")
-print(df.to_string())
+df=pd.read_csv("easy_students_data.csv",index_col="Name")
+# print(df["Name"].to_string())
+# print(df["City"].to_string())
+# print(df[["City", "Score"]].to_string())
+# print(df.iloc[0:2, 1:3].to_string())
+# person =input("enter a person's name: ")
+# try:
+#         print(df.loc[person])
+# except KeyError:
+#         print("Person not found.")
+# print(df[df["City"] == "New York"])
 
 
 
+import pandas as pd
 
