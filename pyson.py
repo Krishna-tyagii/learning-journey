@@ -83,13 +83,19 @@
 
 # print(sparse.mean())
 
+# import pandas as pd
+# data = {
+#     "Name": ["A", "B", "C", "D"],
+#     "Age": [20, 21, None, 22],
+#     "Marks": [85, 90, 88, None]
+# }
+
+# df = pd.DataFrame(data)
+# print(df)
+
+
+
 import pandas as pd
-data = {
-    "Name": ["A", "B", "C", "D"],
-    "Age": [20, 21, None, 22],
-    "Marks": [85, 90, 88, None]
-}
-
-df = pd.DataFrame(data)
-print(df)
-
+data = {111,112,113,114,115}
+series = pd.Series(data)
+print(series)

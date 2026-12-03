@@ -1,7 +1,7 @@
 // // #include <bits/stdc++.h>
 // // using namespace std;
 // // int main(){
-// //     string s="krishna";
+// //     string s=" 458na";
     
 // //     int len=s.size();
 // //     s[len-1]='s';
@@ -923,8 +923,6 @@
 // }
 
 
-
-
 //SECLECTON SORT
 
 // #include <bits/stdc++.h>
@@ -980,7 +978,6 @@
 //     for (int x : arr) {
 //         cout << x << " ";}
 // }
-
 
 // int main() {
 //     vector<int> arr = {5, 2, 4, 1};
