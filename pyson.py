@@ -178,22 +178,48 @@
 # df["Subject"]=df["Subject"].astype(str)
 # print(df.to_string())
 
-import matplotlib.pyplot as plt
-import numpy as np
+# import matplotlib.pyplot as plt
+# import numpy as np
 
-x=np.array([1, 2, 3, 4, 5])
-y=np.array([2, 4, 6, 8, 10])
-style = {
-    'linestyle': '-',
-    'marker': '.',
-    'markersize': 110,
-    'markerfacecolor': 'yellow',
-    'markeredgecolor': 'pink',
-    'markeredgewidth': 111
-}
+# x=np.array([1, 2, 3, 4, 5])
+# y1=np.array([2, 4, 6, 8, 10])
+# y2=np.array([1, 3, 5, 7, 9])
+# y3=np.array([5, 4, 3, 2, 1])
 
-plt.plot(x, y, **style)
-plt.show()
+# style = {
+#     'linestyle': '-',
+#     'marker': '.',
+#     'markersize': 1,
+#     'markerfacecolor': 'yellow',
+#     'markeredgecolor': 'pink',
+#     'markeredgewidth': 2
+# }
+# plt.tick_params(axis="both", colors="pink")
+# plt.title("meow",fontsize=20,color="orange", fontweight="bold", style="italic")
+# plt.plot(x, y1, **style)
+# plt.plot(x, y2, **style)
+# plt.plot(x, y3, **style)
+# plt.xticks(x)
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# import numpy as np
+
+# x=np.array([1, 2, 3, 4, 5])
+# y=np.array([2, 4, 6, 8, 10])
+
+# plt.grid(axis='x',linewidth=2 ,color ='pink',linestyle='--')
+# plt.plot(x,y)
+# plt.show()
 
 
 
+# import matplotlib.pyplot as plt
+# import numpy as np
+
+# categories = ['A', 'B', 'C', 'D', 'E']
+# values =np.array([10, 15, 7, 12, 9])
+# colors = ['red', 'blue', 'green', 'orange', 'purple']
+
+# plt.pie(values, labels=categories,autopct="%1.1f%%",colors=colors, startangle=90)
+# plt.show()
