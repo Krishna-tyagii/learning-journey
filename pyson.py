@@ -154,6 +154,27 @@ df=pd.read_csv("easy_students_data.csv",index_col="Name")
 # print(df[df["City"] == "New York"])
 
 
+#aggregate functions
+# import pandas as pd
+# print(df.mean(numeric_only=True))
+# print(df.min(numeric_only=True))
+# print(df.max(numeric_only=True))
+# print(df.sum(numeric_only=True))
+# print(df.count(numeric_only=True))
+
+
+#Data cleaning
 
 import pandas as pd
+# df=df.drop(columns=['City' , 'Score'])
 
+# df=df.dropna(subset=['City'])
+
+# df =df.fillna({'City': 'Unknown', 'Score': 0})
+# df["City"] = df["City"].replace({"Delhi": "Unknown"})
+
+# df["City"]=df["City"].str.lower()
+
+# df["Subject"]=df["Subject"].astype(str)
+
+print(df.to_string())
