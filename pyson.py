@@ -95,7 +95,35 @@
 
 
 
+# import pandas as pd
+# data = [111,112,113,114,115]
+# series = pd.Series(data , index =[ 'a', 'b', 'c', 'd', 'e'])
+# print(series.loc['a'])
+
+# import pandas as pd
+# data = [111,112,113,114,115]
+# series = pd.Series(data , index =[ 'a', 'b', 'c', 'd', 'e'])
+# series.loc['a'] = 100
+# print(series.iloc[1])
+
+# import pandas as pd
+# data = [111,112,113,114,115]
+# series = pd.Series(data , index =[ 'a', 'b', 'c', 'd', 'e'])
+# print(series[series >=113])
+
+# import pandas as pd
+# caloris = {"day1" :1200 ,"day2" : 1500 , "day3" : 1800}
+           
+# series = pd.Series(caloris)
+# series.iloc[2]= 2000
+# print(series[series >=1500])
+
+
 import pandas as pd
-data = {111,112,113,114,115}
-series = pd.Series(data)
-print(series)
+data = {"Name": ["A", "B", "C", "D"], "Age": [20, 21, None, 22], 
+        "Marks": [85, 90, 88, None]}
+df = pd.DataFrame(data , index = ['a', 'b', 'c', 'd'])
+print(df.iloc[0])
+
+
+
